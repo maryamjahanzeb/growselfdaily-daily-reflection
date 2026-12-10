@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "GrowSelfDaily: Daily Reflection",
+  "version": "1.0.0",
+  "description": "A gentle daily reflection tool for self-awareness, emotional clarity, and healthier relationships.",
+  "homepage_url": "https://growselfdaily.com/",
+  "icons": {"16":"icons/icon16.png","48":"icons/icon48.png","128":"icons/icon128.png"},
+  "action": {"default_title":"Open Daily Reflection","default_popup":"popup.html"}
+}
